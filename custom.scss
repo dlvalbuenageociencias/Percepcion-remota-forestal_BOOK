@@ -1,0 +1,141 @@
+/*-- scss:defaults --*/
+
+// ---------------------------------------------------------------
+// Paleta "Azul Universitario" — tonos azul oscuro / marino formal
+// ---------------------------------------------------------------
+$navy-950:  #050d1a;   // fondo general (más oscuro)
+$navy-900:  #0a1830;   // fondo de paneles / sidebar / navbar
+$navy-850:  #0f2140;   // tarjetas, bloques de código
+$navy-800:  #142c4f;   // bordes, separadores sutiles
+$navy-700:  #1c3a63;   // bordes activos / hover
+$blue-accent:       #3d8bd6;  // color primario (enlaces, iconos, títulos de sección)
+$blue-accent-light: #7fb4e8;  // hover / texto destacado sobre fondo oscuro
+$gold-accent:        #e3b341; // acento cálido para código / detalles
+$text-light:  #e8edf5;
+$text-muted:  #9fb0c7;
+
+$body-bg:     $navy-950;
+$body-color:  $text-light;
+
+$primary:     $blue-accent;
+$secondary:   $navy-700;
+$link-color:  $blue-accent-light;
+
+$navbar-bg:   $navy-900;
+$navbar-fg:   $text-light;
+
+$sidebar-bg:  $navy-900;
+$sidebar-fg:  $text-light;
+
+$code-bg:     $navy-850;
+$code-color:  $gold-accent;
+
+$border-color: $navy-800;
+
+$toc-color:        $blue-accent-light;
+$toc-active-border: $blue-accent;
+
+$callout-border-scale: 15%;
+
+// Tipografía: serif para cuerpo de texto (look "libro" formal),
+// sans-serif para títulos y navegación.
+$font-family-sans-serif: "Segoe UI", -apple-system, system-ui, sans-serif;
+$font-family-monospace: "Cascadia Code", "Consolas", monospace;
+$headings-font-family: $font-family-sans-serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+
+body {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, .quarto-title-banner, .navbar, #quarto-sidebar {
+  font-family: $font-family-sans-serif;
+}
+
+// Encabezados de sección con leve tinte azul y línea inferior sutil
+h2 {
+  border-bottom: 1px solid $navy-800;
+  padding-bottom: 0.3rem;
+  color: $text-light;
+}
+
+// Portada del libro
+.quarto-title-banner {
+  background: linear-gradient(180deg, $navy-900 0%, $navy-950 100%);
+  border-bottom: 1px solid $navy-800;
+}
+
+.quarto-cover-image {
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+}
+
+// Sidebar de navegación (capítulos)
+#quarto-sidebar {
+  border-right: 1px solid $navy-800;
+}
+
+.sidebar-navigation .sidebar-item a {
+  color: $text-muted;
+}
+
+.sidebar-navigation .sidebar-item a:hover,
+.sidebar-navigation .sidebar-item.active > a {
+  color: $blue-accent-light;
+}
+
+// Tabla de contenidos (derecha)
+#TOC {
+  border-left: 1px solid $navy-800;
+}
+
+// Tarjetas / callouts: bordes redondeados y fondo levemente elevado
+.callout {
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.callout.callout-style-default > .callout-body-container {
+  background-color: $navy-850;
+}
+
+// Tablas
+.table, table {
+  --bs-table-bg: transparent;
+  border-color: $navy-800 !important;
+}
+
+thead {
+  border-bottom: 2px solid $blue-accent !important;
+}
+
+// Bloques de código
+pre.sourceCode, div.sourceCode {
+  border: 1px solid $navy-800;
+  border-radius: 6px;
+}
+
+// Enlaces externos con icono más discreto
+a.external::after {
+  opacity: 0.6;
+}
+
+// Pie de página
+.page-footer {
+  background-color: $navy-900;
+  border-top: 1px solid $navy-800;
+  color: $text-muted;
+}
+
+// Franja de "banner" para imágenes de portada de capítulo
+.chapter-banner {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}

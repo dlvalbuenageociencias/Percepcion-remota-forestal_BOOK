@@ -1,0 +1,49 @@
+# Bienvenida {.unnumbered}
+
+Este es el libro-guía del curso **Percepción Remota e Interpretación de Imágenes**, del programa de **Ingeniería Forestal**, Facultad de Medio Ambiente y Recursos Naturales.
+
+Aquí se reúne, de forma progresiva a lo largo del semestre, el contenido teórico, los laboratorios, las figuras, ilustraciones, animaciones y enlaces de video de cada tema visto en clase.
+
+::: {.callout-note}
+## Este libro está en construcción permanente
+
+El contenido se publica **por temas**, en el mismo orden en que se dictan durante el semestre. Cada semana se agregan nuevos capítulos: no es necesario que todo el material exista desde el primer día.
+:::
+
+## ¿Cómo usar este libro?
+
+- El **menú lateral izquierdo** lista los capítulos disponibles: cada uno corresponde a un tema o unidad didáctica del curso.
+- La **tabla de contenido de la derecha** permite saltar directamente a una sección dentro del capítulo que estás leyendo.
+- Usa el buscador (ícono de lupa en la parte superior) para encontrar un término específico en todo el libro.
+
+::: {.callout-tip}
+## Consejo
+
+Revisa el capítulo correspondiente **antes** de cada clase magistral y vuelve a él después del laboratorio, para repasar con las figuras y enlaces incluidos.
+:::
+
+## Estructura del curso (2026-I)
+
+| Unidad | Tema |
+|:---|:---|
+| 0 | Presentación de la asignatura |
+| 1 | Conceptos básicos de percepción remota |
+| 2 | Conceptos generales de fotogrametría |
+| 3 | Sistemas de sensores de percepción remota |
+| 4 | Metodología para la interpretación de imágenes de sensores remotos |
+| 5 | Interpretación de imágenes de sensores remotos |
+| 6 | Cobertura y uso de la tierra |
+
+: Unidades didácticas del curso {.striped}
+
+::: {.callout-important}
+## Estado actual
+
+Por ahora el libro incluye la **Unidad 0 — Presentación de la asignatura**. Las unidades 1 a 6 se irán publicando a medida que avanza el semestre.
+:::
+
+---
+
+**Profesor:** Ing. F. David Valbuena
+**Programa:** Ingeniería Forestal
+**Facultad:** Medio Ambiente y Recursos Naturales

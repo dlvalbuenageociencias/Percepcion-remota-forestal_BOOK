@@ -1,0 +1,50 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: es
+
+book:
+  title: "Percepción Remota e Interpretación de Imágenes"
+  subtitle: "Ciencias Forestales"
+  author: "Ing. F. David Valbuena"
+  date: last-modified
+  date-format: "D [de] MMMM, YYYY"
+  cover-image: images/portada-teledeteccion.png
+  cover-image-alt: "Ilustración de percepción remota aplicada a bosques: dron, imagen satelital y análisis espectral"
+  page-footer:
+    left: "© 2026 Ingeniería Forestal — Facultad de Medio Ambiente y Recursos Naturales"
+    right: "Curso 2026-I · Hecho con Quarto"
+  page-navigation: true
+  search: true
+  sidebar:
+    style: floating
+    background: dark
+    collapse-level: 1
+    pinned: true
+
+  chapters:
+    - index.qmd
+    - chapters/01-presentacion-asignatura.qmd
+    # A medida que avance el semestre se agregan aquí los siguientes temas:
+    # - chapters/02-conceptos-basicos-percepcion-remota.qmd     # Unidad 1
+    # - chapters/03-conceptos-fotogrametria.qmd                 # Unidad 2
+    # - chapters/04-sistemas-sensores.qmd                       # Unidad 3
+    # - chapters/05-metodologia-interpretacion.qmd              # Unidad 4
+    # - chapters/06-interpretacion-imagenes.qmd                 # Unidad 5
+    # - chapters/07-cobertura-uso-tierra.qmd                    # Unidad 6
+
+format:
+  html:
+    theme: [darkly, custom.scss]
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    number-depth: 2
+    smooth-scroll: true
+    code-copy: true
+    code-overflow: wrap
+    fig-cap-location: bottom
+    link-external-icon: true
+    link-external-newwindow: true
+    mainfont: "Georgia, 'Segoe UI', system-ui, sans-serif"
