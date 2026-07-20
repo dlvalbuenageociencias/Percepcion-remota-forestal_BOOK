@@ -1,39 +1,41 @@
 /*-- scss:defaults --*/
 
 // ---------------------------------------------------------------
-// Paleta "Azul Universitario" — tonos azul oscuro / marino formal
+// Paleta "Azul Universitario" — diseño claro, acentos azul marino
 // ---------------------------------------------------------------
-$navy-950:  #050d1a;   // fondo general (más oscuro)
-$navy-900:  #0a1830;   // fondo de paneles / sidebar / navbar
-$navy-850:  #0f2140;   // tarjetas, bloques de código
-$navy-800:  #142c4f;   // bordes, separadores sutiles
-$navy-700:  #1c3a63;   // bordes activos / hover
-$blue-accent:       #3d8bd6;  // color primario (enlaces, iconos, títulos de sección)
-$blue-accent-light: #7fb4e8;  // hover / texto destacado sobre fondo oscuro
-$gold-accent:        #e3b341; // acento cálido para código / detalles
-$text-light:  #e8edf5;
-$text-muted:  #9fb0c7;
+$navy-950:  #050d1a;
+$navy-900:  #0a1830;   // color principal de títulos y navegación
+$navy-800:  #142c4f;
+$navy-700:  #1c3a63;
+$blue-accent:       #1d4e89;  // enlaces (buen contraste sobre blanco)
+$blue-accent-dark:  #0a1830;
 
-$body-bg:     $navy-950;
-$body-color:  $text-light;
+$text-body:   #2b313a;
+$text-muted:  #5c6572;
+$bg-page:     #ffffff;
+$bg-subtle:   #f4f6fa;   // sidebar, tarjetas, código
+$border-soft: #dde3ec;
 
-$primary:     $blue-accent;
-$secondary:   $navy-700;
-$link-color:  $blue-accent-light;
+$body-bg:     $bg-page;
+$body-color:  $text-body;
 
-$navbar-bg:   $navy-900;
-$navbar-fg:   $text-light;
+$primary:     $navy-900;
+$secondary:   $blue-accent;
+$link-color:  $blue-accent;
 
-$sidebar-bg:  $navy-900;
-$sidebar-fg:  $text-light;
+$navbar-bg:   $bg-page;
+$navbar-fg:   $navy-900;
 
-$code-bg:     $navy-850;
-$code-color:  $gold-accent;
+$sidebar-bg:  $bg-subtle;
+$sidebar-fg:  $text-body;
 
-$border-color: $navy-800;
+$code-bg:     $bg-subtle;
+$code-color:  $navy-800;
 
-$toc-color:        $blue-accent-light;
-$toc-active-border: $blue-accent;
+$border-color: $border-soft;
+
+$toc-color:        $blue-accent;
+$toc-active-border: $navy-900;
 
 $callout-border-scale: 15%;
 
@@ -43,39 +45,51 @@ $font-family-sans-serif: "Segoe UI", -apple-system, system-ui, sans-serif;
 $font-family-monospace: "Cascadia Code", "Consolas", monospace;
 $headings-font-family: $font-family-sans-serif;
 $headings-font-weight: 600;
+$headings-color: $navy-900;
 
 /*-- scss:rules --*/
 
 body {
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
   line-height: 1.7;
+  color: $text-body;
 }
 
 h1, h2, h3, h4, h5, .quarto-title-banner, .navbar, #quarto-sidebar {
   font-family: $font-family-sans-serif;
 }
 
-// Encabezados de sección con leve tinte azul y línea inferior sutil
+h1, h2, h3, h4, h5 {
+  color: $navy-900;
+}
+
+// Encabezados de sección con línea inferior sutil
 h2 {
-  border-bottom: 1px solid $navy-800;
+  border-bottom: 1px solid $border-soft;
   padding-bottom: 0.3rem;
-  color: $text-light;
 }
 
-// Portada del libro
 .quarto-title-banner {
-  background: linear-gradient(180deg, $navy-900 0%, $navy-950 100%);
-  border-bottom: 1px solid $navy-800;
+  background: $bg-page;
+  border-bottom: 2px solid $navy-900;
 }
 
-.quarto-cover-image {
-  border-radius: 10px;
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55);
+.quarto-title-banner h1.title,
+.quarto-title-banner .subtitle {
+  color: $navy-900;
+}
+
+.quarto-title-meta-heading {
+  color: $blue-accent;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 0.85rem;
 }
 
 // Sidebar de navegación (capítulos)
 #quarto-sidebar {
-  border-right: 1px solid $navy-800;
+  border-right: 1px solid $border-soft;
+  background-color: $bg-subtle;
 }
 
 .sidebar-navigation .sidebar-item a {
@@ -84,58 +98,69 @@ h2 {
 
 .sidebar-navigation .sidebar-item a:hover,
 .sidebar-navigation .sidebar-item.active > a {
-  color: $blue-accent-light;
+  color: $navy-900;
+  font-weight: 600;
+}
+
+.sidebar-title {
+  color: $navy-900;
 }
 
 // Tabla de contenidos (derecha)
 #TOC {
-  border-left: 1px solid $navy-800;
+  border-left: 1px solid $border-soft;
 }
 
-// Tarjetas / callouts: bordes redondeados y fondo levemente elevado
+#TOC .toc-active {
+  color: $navy-900 !important;
+  font-weight: 600;
+}
+
+// Tarjetas / callouts: bordes redondeados y sombra suave
 .callout {
   border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
-}
-
-.callout.callout-style-default > .callout-body-container {
-  background-color: $navy-850;
+  box-shadow: 0 2px 10px rgba(10, 24, 48, 0.08);
 }
 
 // Tablas
 .table, table {
   --bs-table-bg: transparent;
-  border-color: $navy-800 !important;
+  border-color: $border-soft !important;
 }
 
 thead {
-  border-bottom: 2px solid $blue-accent !important;
+  border-bottom: 2px solid $navy-900 !important;
+  color: $navy-900;
 }
 
 // Bloques de código
 pre.sourceCode, div.sourceCode {
-  border: 1px solid $navy-800;
+  border: 1px solid $border-soft;
   border-radius: 6px;
-}
-
-// Enlaces externos con icono más discreto
-a.external::after {
-  opacity: 0.6;
 }
 
 // Pie de página
 .page-footer {
-  background-color: $navy-900;
-  border-top: 1px solid $navy-800;
+  background-color: $bg-subtle;
+  border-top: 1px solid $border-soft;
   color: $text-muted;
 }
 
-// Franja de "banner" para imágenes de portada de capítulo
+// Imagen grande de bienvenida / cabecera de capítulo
+.cover-banner,
 .chapter-banner {
   width: 100%;
+  border-radius: 10px;
+  margin: 1.5rem 0;
+  box-shadow: 0 10px 30px rgba(10, 24, 48, 0.18);
+}
+
+.chapter-banner {
   max-height: 320px;
   object-fit: cover;
-  border-radius: 10px;
-  margin-bottom: 1.5rem;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.cover-banner {
+  max-height: 480px;
+  object-fit: cover;
 }

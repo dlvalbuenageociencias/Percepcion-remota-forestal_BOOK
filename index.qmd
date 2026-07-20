@@ -4,11 +4,7 @@ Este es el libro-guía del curso **Percepción Remota e Interpretación de Imág
 
 Aquí se reúne, de forma progresiva a lo largo del semestre, el contenido teórico, los laboratorios, las figuras, ilustraciones, animaciones y enlaces de video de cada tema visto en clase.
 
-::: {.callout-note}
-## Este libro está en construcción permanente
-
-El contenido se publica **por temas**, en el mismo orden en que se dictan durante el semestre. Cada semana se agregan nuevos capítulos: no es necesario que todo el material exista desde el primer día.
-:::
+![](images/portada-teledeteccion.png){.cover-banner fig-alt="Ilustración de percepción remota aplicada a bosques: dron, imagen satelital y análisis espectral"}
 
 ## ¿Cómo usar este libro?
 
@@ -35,12 +31,6 @@ Revisa el capítulo correspondiente **antes** de cada clase magistral y vuelve a
 | 6 | Cobertura y uso de la tierra |
 
 : Unidades didácticas del curso {.striped}
-
-::: {.callout-important}
-## Estado actual
-
-Por ahora el libro incluye la **Unidad 0 — Presentación de la asignatura**. Las unidades 1 a 6 se irán publicando a medida que avanza el semestre.
-:::
 
 ---
 

@@ -103,9 +103,3 @@ El curso se organiza en las siguientes unidades didácticas, que se irán public
 | 6 | Cobertura y uso de la tierra | — |
 
 : Unidades didácticas {.striped}
-
-::: {.callout-note}
-## Próximos pasos
-
-Cada unidad incluirá contenido teórico, laboratorios guiados, figuras, animaciones y enlaces de video a medida que avance el semestre.
-:::
