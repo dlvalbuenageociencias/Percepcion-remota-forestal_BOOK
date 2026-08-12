@@ -7,17 +7,17 @@
 | | |
 |:---|:---|
 | **Curso** | Sensores Remotos e Interpretación de Imágenes |
-| **Programa** | Ingeniería Forestal |
+| **Programa** | Ciencias Forestales |
 | **Facultad** | Medio Ambiente y Recursos Naturales |
 | **Profesor** | Ing. F. David Valbuena |
-| **Periodo académico** | 2026-I |
+| **Periodo académico** | 2026-III |
 
 ## Metodología de clases
 
 El curso combina tres tipos de actividad:
 
 - **Clases magistrales**, en las aulas asignadas.
-- **Ejercicios prácticos**, desarrollados en equipos especializados y con software especializado (equipos personales y laboratorio).
+- [Ejercicios prácticos]{.resaltado}, desarrollados en equipos especializados y con software especializado (equipos personales y laboratorio).
 - **Talleres**, en grupos conformados para la asignatura.
 - **Práctica académica**, como actividad evaluativa independiente.
 
@@ -29,17 +29,17 @@ Como material de apoyo (*ayudas*) se entregarán presentaciones, ejercicios prá
 El manejo de software es trabajo propio de cada estudiante, fuera del horario de clase. Se trabajará principalmente con:
 
 - **QGIS** — <https://qgis.org/>
-- **ArcGIS Pro**
+- **ArcGIS Pro** — <https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview>
 :::
 
-## Calendario académico 2026-I
+## Calendario académico 2026-III
 
 | Actividad | Fecha |
 |:---|:---|
-| Primer parcial | Viernes, 13 de marzo de 2026 |
-| Práctica académica | Miércoles, 18 de abril de 2026 |
-| Segundo parcial | Viernes, 08 de mayo de 2026 |
-| Examen final | Lunes, 01 de junio de 2026 |
+| Primer parcial | Viernes, 11 de septiembre de 2026 |
+| Práctica académica | Miércoles, 07 de octubre de 2026 |
+| Segundo parcial | Viernes, 06 de noviembre de 2026 |
+| Examen final | Lunes, 02 de diciembre de 2026 |
 
 : Fechas clave del semestre {.striped}
 
@@ -61,20 +61,20 @@ El manejo de software es trabajo propio de cada estudiante, fuera del horario de
 ::: {.callout-caution}
 ## Registro en el Aula Virtual
 
-Registro obligatorio con clave **FI_2026-1**, hasta el **13 de febrero de 2026** (antes de iniciar clases). Esta actividad **tiene nota**.
+Registro obligatorio con clave **FI_2026-3**, hasta el **14 de agosto de 2026** (antes de iniciar clases). Esta actividad **tiene nota**.
 :::
 
 ### Grupos de trabajo
 
-1. Se conforman grupos de trabajo de **máximo 3 estudiantes**. Los grupos pueden conformarse en cada una de las actividades propuestas.
+1. Se conforman grupos de trabajo de **máximo 3 estudiantes**. Los grupos pueden conformarse en cada una de las actividades propuestas (Variables).
 2. **No** se permiten grupos con estudiantes de diferentes horarios.
 
 ### Asistencia
 
 3. La asistencia es **obligatoria** los días que se programen clases.
 4. **No** se puede asistir a las clases de un grupo distinto al asignado: cada estudiante debe asistir en su horario.
-5. Las clases son presenciales en las aulas asignadas; no es necesario preguntar en cada sesión si será presencial, salvo que se indique lo contrario.
-6. Las excusas solo se aceptan si tienen un carácter válido ante la UD.
+5. Las clases son presenciales en las aulas asignadas; [no es necesario preguntar en cada sesión si será presencial, salvo que se indique lo contrario.]{.resaltado}
+6. **Las excusas solo se aceptan si tienen un carácter válido ante la UD.**
 7. La lista de asistencia se cierra **15 minutos** después de iniciada la clase.
 
 ::: {.callout-warning}
@@ -85,21 +85,313 @@ No se asigna pérdida por fallas como medida alterna para perder la asignatura: 
 
 ### Conducta en clase
 
-8. No se permite dormir en clase (en tal caso, se debe salir del salón).
-9. No se permite el uso constante del celular u otros dispositivos electrónicos que distraigan el desarrollo de la clase; esto puede tener sanciones en la nota.
+8. [No]{.resaltado} se permite dormir en clase (en tal caso, se debe salir del salón).
+9. [No]{.resaltado} se permite el uso constante del celular u otros dispositivos electrónicos que distraigan el desarrollo de la clase; esto puede tener sanciones en la nota.
 10. Se espera disposición para aprender y analizar.
+
+### Política de ayudas
+
+El acompañamiento y las ayudas adicionales fuera de clase (asesorías, resolución de dudas, tiempo extra) están directamente condicionados a la asistencia, el cumplimiento y la participación de cada estudiante en el curso.
+
+::: {layout-ncol="3"}
+
+![**SI** — Asistencia + cumplimiento + participación](../images/politica-ayudas-si.gif){fig-alt="Reacción positiva ante buena asistencia, cumplimiento y participación del estudiante"}
+
+![**Mmmhhh…** — Caso dudoso](../images/politica-ayudas-duda.gif){fig-alt="Reacción de duda ante un caso intermedio de asistencia y cumplimiento"}
+
+![**NO** — Baja asistencia + no cumplimiento + baja participación](../images/politica-ayudas-no.gif){fig-alt="Reacción negativa ante baja asistencia, incumplimiento y baja participación del estudiante"}
+
+:::
+
+## Resultados de la asignatura
+
+Con los datos históricos de estudiantes del curso (horas de clase, horas de trabajo independiente y nota final), se evalúa la relación entre el tiempo invertido y el desempeño alcanzado. Pasa el cursor sobre cualquier punto de las gráficas para ver el detalle de cada estudiante.
+
+```{python}
+#| echo: false
+#| warning: false
+#| message: false
+
+import numpy as np
+import pandas as pd
+from scipy.optimize import curve_fit
+from scipy.stats import linregress
+import plotly.graph_objects as go
+
+# Paleta del libro (custom.scss, tema "Satélite Azul") — actualizar aquí si cambia el tema.
+COLOR_PRIMARY   = "#0b2a4a"  # navy-900
+COLOR_SECONDARY = "#1f7fbc"  # azure-600
+COLOR_ACCENT    = "#2fa8e0"  # sky-500
+COLOR_MUTED     = "#175f97"  # navy-700
+COLOR_GRID      = "#d9e3ec"  # border-soft
+COLOR_BG        = "#f9fbfd"  # bg-page
+COLOR_TEXT      = "#1b2430"  # text-body
+FONT_FAMILY     = "Segoe UI, -apple-system, system-ui, sans-serif"
+
+df = pd.read_csv("../data/01-resultados-asignatura/resultados-asignatura.csv")
+
+def base_layout(title, xaxis_title, yaxis_title):
+    return dict(
+        title=dict(text=title, font=dict(color=COLOR_PRIMARY, size=18, family=FONT_FAMILY)),
+        xaxis=dict(title=xaxis_title, gridcolor=COLOR_GRID, zerolinecolor=COLOR_GRID),
+        yaxis=dict(title=yaxis_title, gridcolor=COLOR_GRID, zerolinecolor=COLOR_GRID, range=[0, 5.2]),
+        plot_bgcolor=COLOR_BG,
+        paper_bgcolor=COLOR_BG,
+        font=dict(family=FONT_FAMILY, color=COLOR_TEXT, size=13),
+        hoverlabel=dict(bgcolor="white", font=dict(family=FONT_FAMILY, color=COLOR_TEXT), bordercolor=COLOR_GRID),
+        legend=dict(
+            orientation="v",
+            yanchor="bottom", y=0.03,
+            xanchor="right", x=0.98,
+            bgcolor="rgba(255,255,255,0.88)",
+            bordercolor=COLOR_GRID, borderwidth=1,
+        ),
+        margin=dict(t=60, l=60, r=30, b=55),
+    )
+```
+
+### Horas de clase vs. nota final
+
+Relación entre la asistencia a clase y la nota final, con su ajuste de regresión lineal.
+
+```{python}
+#| echo: false
+#| warning: false
+
+x = df["hora_asist"].to_numpy()
+y = df["nota_final"].to_numpy()
+lr = linregress(x, y)
+
+x_line = np.linspace(x.min(), x.max(), 100)
+y_line = lr.slope * x_line + lr.intercept
+
+fig1 = go.Figure()
+fig1.add_trace(go.Scatter(
+    x=x, y=y, mode="markers", name="Estudiantes",
+    marker=dict(size=9, color=COLOR_SECONDARY, line=dict(width=1, color=COLOR_PRIMARY), opacity=0.85),
+    customdata=df[["estudiante", "hora_asist", "nota_final"]].to_numpy(),
+    hovertemplate="<b>%{customdata[0]}</b><br>Horas de clase: %{customdata[1]}<br>Nota final: %{customdata[2]:.2f}<extra></extra>",
+))
+fig1.add_trace(go.Scatter(
+    x=x_line, y=y_line, mode="lines", name="Ajuste lineal",
+    line=dict(color=COLOR_PRIMARY, width=3),
+    hoverinfo="skip",
+))
+fig1.add_annotation(
+    x=0.03, y=0.95, xref="paper", yref="paper", showarrow=False, align="left",
+    text=f"y = {lr.slope:.4f}x {lr.intercept:+.4f}<br>R² = {lr.rvalue**2:.4f}",
+    font=dict(color=COLOR_PRIMARY, size=13, family=FONT_FAMILY),
+    bgcolor="rgba(255,255,255,0.8)", bordercolor=COLOR_GRID, borderwidth=1,
+)
+fig1.update_layout(**base_layout("Horas de clase vs. nota final", "Horas de clase", "Nota final"))
+fig1.show()
+```
+
+En promedio, cada hora de clase se asocia con un incremento de `{python} f"{lr.slope:.3f}"` puntos en la nota final (R² = `{python} f"{lr.rvalue**2:.3f}"`).
+
+### Horas de trabajo del estudiante vs. nota final
+
+A diferencia de la asistencia, el trabajo independiente muestra un comportamiento de **saturación**: la nota sube rápido al inicio y luego se estabiliza. Se compararon tres modelos de crecimiento (logístico, Gompertz y Von Bertalanffy) y se seleccionó el de mejor ajuste según su AIC.
+
+```{python}
+#| echo: false
+#| warning: false
+
+x2 = df["hor_trabajo"].to_numpy()
+y2 = df["nota_final"].to_numpy()
+
+def logistic(x, a, b, c):
+    return a / (1 + np.exp(-b * (x - c)))
+
+def gompertz(x, a, b, c):
+    return a * np.exp(-b * np.exp(-c * x))
+
+def von_bertalanffy(x, linf, k, t0):
+    return linf * (1 - np.exp(-k * (x - t0)))
+
+models = {
+    "Logístico": (logistic, [5, 0.1, 20], "dash"),
+    "Gompertz": (gompertz, [5, 2, 0.05], "solid"),
+    "Von Bertalanffy": (von_bertalanffy, [5, 0.05, -5], "dot"),
+}
+
+x_grid = np.linspace(x2.min(), x2.max(), 200)
+fits = {}
+for name, (func, p0, dash) in models.items():
+    popt, _ = curve_fit(func, x2, y2, p0=p0, maxfev=20000)
+    yhat = func(x2, *popt)
+    ss_res = np.sum((y2 - yhat) ** 2)
+    ss_tot = np.sum((y2 - y2.mean()) ** 2)
+    r2 = 1 - ss_res / ss_tot
+    n, k = len(y2), len(popt)
+    aic = n * np.log(ss_res / n) + 2 * k
+    fits[name] = dict(func=func, popt=popt, r2=r2, aic=aic, dash=dash)
+
+best_name = min(fits, key=lambda n: fits[n]["aic"])
+
+fig2 = go.Figure()
+fig2.add_trace(go.Scatter(
+    x=x2, y=y2, mode="markers", name="Estudiantes",
+    marker=dict(size=9, color=COLOR_SECONDARY, line=dict(width=1, color=COLOR_PRIMARY), opacity=0.85),
+    customdata=df[["estudiante", "hor_trabajo", "nota_final"]].to_numpy(),
+    hovertemplate="<b>%{customdata[0]}</b><br>Horas de trabajo: %{customdata[1]}<br>Nota final: %{customdata[2]:.2f}<extra></extra>",
+))
+
+curve_colors = {"Logístico": COLOR_ACCENT, "Gompertz": COLOR_PRIMARY, "Von Bertalanffy": COLOR_MUTED}
+for name, info in fits.items():
+    y_grid = info["func"](x_grid, *info["popt"])
+    label = f"{name} ★ mejor ajuste" if name == best_name else name
+    fig2.add_trace(go.Scatter(
+        x=x_grid, y=y_grid, mode="lines", name=f"{label} (R² = {info['r2']:.3f})",
+        line=dict(color=curve_colors[name], width=4 if name == best_name else 2, dash=info["dash"]),
+        hoverinfo="skip",
+    ))
+
+fig2.add_annotation(
+    x=0.03, y=0.95, xref="paper", yref="paper", showarrow=False, align="left",
+    text=f"Mejor ajuste: <b>{best_name}</b><br>R² = {fits[best_name]['r2']:.4f} · AIC = {fits[best_name]['aic']:.1f}",
+    font=dict(color=COLOR_PRIMARY, size=13, family=FONT_FAMILY),
+    bgcolor="rgba(255,255,255,0.8)", bordercolor=COLOR_GRID, borderwidth=1,
+)
+fig2.update_layout(**base_layout("Horas de trabajo vs. nota final", "Horas de trabajo del estudiante", "Nota final"))
+fig2.show()
+```
+
+Se puede hacer clic en los nombres de la leyenda para mostrar u ocultar cada curva y comparar los tres modelos.
+
+### Fórmula de resultado de la asignatura
+
+Ponderando ambos componentes, el resultado de la asignatura se estima como:
+
+$$
+\text{Resultado Asignatura} = 0.2 \times \text{Clase Magistral} + 0.8 \times \text{Trabajo Estudiante}
+$$
 
 ## Contenido del curso
 
-El curso se organiza en las siguientes unidades didácticas, que se irán publicando como capítulos de este libro a lo largo del semestre:
+El curso se organiza en seis unidades didácticas, que se irán publicando como capítulos de este libro a lo largo del semestre. A continuación se presenta una caracterización más profunda de cada una, con sus referencias académicas.
 
-| Unidad | Tema | Contenido |
-|:---:|:---|:---|
-| 1 | Conceptos básicos de percepción remota | Definición, aplicaciones, componentes del sistema de percepción remota, tipos de sensores, plataformas, procesos de captura. |
-| 2 | Conceptos generales de fotogrametría | Definición, cámaras fotogramétricas, escala de fotografía aérea, cálculos, visión estereoscópica. |
-| 3 | Sistemas de sensores de percepción remota | Clasificación de sensores, sistemas principales, imágenes de satélite, resolución, aplicación. |
-| 4 | Metodología para la interpretación de imágenes de sensores remotos | — |
-| 5 | Interpretación de imágenes de sensores remotos | — |
-| 6 | Cobertura y uso de la tierra | — |
+### Unidad 1 · Conceptos básicos de percepción remota
 
-: Unidades didácticas {.striped}
+::: {.unit-detail}
+::: {.unit-detail-imgs}
+![](../images/unidades/unidad1-percepcion-remota.jpg){.unit-detail-img fig-alt="La Tierra vista desde el espacio (imagen Blue Marble, satélite Suomi NPP)"}
+
+![](../images/unidades/unidad1-colombia.jpg){.unit-detail-img fig-alt="Imagen satelital de Barranquilla, Colombia, y la pluma de sedimentos del río Magdalena, satélite Sentinel-2"}
+:::
+
+::: {.unit-detail-text}
+La percepción remota (o teledetección) es la ciencia y la técnica de obtener información sobre un objeto, área o fenómeno a través del análisis de datos adquiridos por un dispositivo que no está en contacto físico con lo observado [@lillesand2015]. El vínculo entre el sensor y la superficie terrestre es la radiación electromagnética: la energía —proveniente del sol en los sistemas pasivos, o emitida por el propio sensor en los sistemas activos como el radar— interactúa con la atmósfera y con los objetos de la superficie (reflexión, absorción, transmisión) antes de ser captada y registrada [@chuvieco2008].
+
+Todo sistema de percepción remota comparte los mismos componentes: una fuente de energía, la atmósfera como medio de propagación, el objeto o cobertura de interés, el sensor, la plataforma que lo transporta (satélite, aeronave o dron) y, finalmente, los procesos de transmisión, procesamiento e interpretación de los datos [@chuvieco2008]. Comprender esta cadena es la base para todas las unidades siguientes: desde la fotogrametría hasta la clasificación de coberturas del suelo.
+
+*Imagen 1: "Blue Marble", mosaico de la Tierra obtenido con el instrumento VIIRS del satélite Suomi NPP. Fuente: NASA/USGS (dominio público).*
+
+*Imagen 2 (Colombia): Barranquilla y la desembocadura del río Magdalena en el mar Caribe, con su pluma de sedimentos claramente visible. Satélite Sentinel-2. Fuente: Copernicus Sentinel data (2022), procesada por la ESA.*
+:::
+:::
+
+### Unidad 2 · Conceptos generales de fotogrametría
+
+::: {.unit-detail .unit-detail-alt}
+::: {.unit-detail-imgs}
+![](../images/unidades/unidad2-fotogrametria.jpg){.unit-detail-img fig-alt="Par de fotografías aéreas estereoscópicas de Villanueva, Nuevo México (1984)"}
+
+![](../images/unidades/unidad2-colombia.jpg){.unit-detail-img fig-alt="Fotografía aérea de un sector urbano de Bogotá, Colombia"}
+:::
+
+::: {.unit-detail-text}
+La fotogrametría es la ciencia y tecnología que permite obtener mediciones confiables (posición, forma, tamaño) a partir de fotografías y otros registros de energía electromagnética, además de información cualitativa mediante su interpretación [@wolf2014]. Su aplicación clásica es la fotografía aérea, capturada con cámaras métricas especializadas que garantizan una geometría de proyección conocida y corregible.
+
+Un concepto central es la visión estereoscópica: cuando dos fotografías consecutivas de una misma franja de vuelo se traslapan (típicamente 60% de recubrimiento longitudinal y 30% transversal), es posible observarlas en pareja —como en la imagen— y reconstruir la percepción de profundidad y relieve del terreno mediante el fenómeno de la paralaje estereoscópica [@wolf2014]. Sobre esta base se calculan escalas de foto, modelos digitales de elevación y ortofotos, insumos fundamentales para la cartografía forestal. En Colombia, el Instituto Geográfico Agustín Codazzi (IGAC) ha acumulado más de 70 años de vuelos fotogramétricos sobre el territorio nacional, hoy disponibles como datos abiertos bajo licencia CC-BY 4.0.
+
+*Imagen 1: par estereoscópico de fotografías aéreas tomadas sobre Villanueva, Nuevo México, en 1984 (escala original 1:24 000). Fuente: USGS (dominio público).*
+
+*Imagen 2 (Colombia): fotografía aérea de un sector urbano de Bogotá (antigua fábrica de Bavaria, localidad de Kennedy). Fuente: Felipe Restrepo Acosta, Wikimedia Commons (CC BY-SA 4.0).*
+:::
+:::
+
+### Unidad 3 · Sistemas de sensores de percepción remota
+
+::: {.unit-detail}
+::: {.unit-detail-imgs}
+![](../images/unidades/unidad3-sensores.jpg){.unit-detail-img fig-alt="Mosaico satelital Landsat 8 y 9 de la isla de Hawái"}
+
+![](../images/unidades/unidad3-colombia.jpg){.unit-detail-img fig-alt="Fotografía astronáutica de la Sierra Nevada de Santa Marta, Colombia, tomada desde la Estación Espacial Internacional"}
+:::
+
+::: {.unit-detail-text}
+Los sensores remotos se clasifican, en primer lugar, según su fuente de energía: los sensores **pasivos** registran la radiación reflejada o emitida naturalmente por la escena (cámaras ópticas, radiómetros), mientras que los sensores **activos** —como el radar (SAR) o el LiDAR— emiten su propia energía y miden la señal de retorno [@chuvieco2008]. También se distinguen por su resolución espectral, desde sensores pancromáticos (una sola banda ancha) hasta multiespectrales e hiperespectrales (decenas o cientos de bandas angostas) [@lillesand2015].
+
+Estos sensores operan sobre distintas plataformas —satelitales, aerotransportadas, drones (UAV) e incluso naves tripuladas— y varían en cuatro tipos de resolución que determinan su aptitud para cada aplicación forestal: espacial (tamaño de píxel), espectral (número y ancho de bandas), radiométrica (niveles de gris distinguibles) y temporal (frecuencia de revisita) [@lillesand2015]. Programas como Landsat (resolución de 30 m y el registro continuo más largo de la Tierra desde 1972) o Sentinel-2 (10 m, programa Copernicus de la ESA) son referencia obligada para el monitoreo forestal.
+
+*Imagen 1: mosaico de la isla de Hawái, satélites Landsat 8 y 9. Fuente: NASA/USGS Landsat (dominio público).*
+
+*Imagen 2 (Colombia): macizo de la Sierra Nevada de Santa Marta, fotografiado a mano por astronautas a bordo de la Estación Espacial Internacional —una plataforma de percepción remota tripulada, distinta del satélite o el avión—. Fuente: NASA (dominio público).*
+:::
+:::
+
+### Unidad 4 · Metodología para la interpretación de imágenes de sensores remotos
+
+::: {.unit-detail .unit-detail-alt}
+::: {.unit-detail-imgs}
+![](../images/unidades/unidad4-metodologia-interpretacion.jpg){.unit-detail-img fig-alt="Imagen Landsat de un campo de amapolas junto a una planta solar en California"}
+
+![](../images/unidades/unidad4-colombia.jpg){.unit-detail-img fig-alt="Imagen Sentinel-2 de la región del Guaviare, Colombia, mostrando fragmentación del bosque amazónico"}
+:::
+
+::: {.unit-detail-text}
+Antes de clasificar una imagen digitalmente, el intérprete humano se apoya en un conjunto de **elementos de interpretación visual** que permiten distinguir coberturas y objetos: tono o color, textura, patrón, forma, tamaño, sombra y sitio o asociación con el entorno [@lillesand2015]. En la imagen de ejemplo, el contraste de color entre el cultivo florecido y los paneles solares, junto con el patrón geométrico de estos últimos, ilustra cómo estos elementos se combinan para identificar coberturas sin necesidad de un solo píxel de información espectral aislado.
+
+La metodología de interpretación sigue, en general, una secuencia lógica: detección de un objeto o patrón, identificación de qué es, análisis de su distribución espacial, deducción de procesos o relaciones asociadas, clasificación en categorías y, finalmente, verificación en campo (*ground truth*) que confirme o corrija la interpretación [@lillesand2015]. Esta secuencia es la que se aplicará, unidad tras unidad, sobre imágenes de cobertura forestal. El caso colombiano de la imagen 2 es un ejemplo escolar de esta metodología: el patrón geométrico regular de parches claros dentro de la matriz boscosa oscura —tono, textura y forma claramente distintos del bosque continuo— permite identificar de inmediato zonas de tala para uso agropecuario.
+
+*Imagen 1: campo de amapolas junto a una planta solar en California, satélite Landsat 9 (15 de abril de 2023). Fuente: NASA/USGS Landsat (dominio público).*
+
+*Imagen 2 (Colombia): fragmentación del bosque amazónico por deforestación en el departamento del Guaviare, 2016, satélite Sentinel-2. Fuente: Copernicus Sentinel data (2016), procesada por la ESA.*
+:::
+:::
+
+### Unidad 5 · Interpretación de imágenes de sensores remotos
+
+::: {.unit-detail}
+::: {.unit-detail-imgs}
+![](../images/unidades/unidad5-interpretacion-imagenes.jpg){.unit-detail-img fig-alt="Mapa global de tipos de cobertura terrestre derivado de datos MODIS"}
+
+![](../images/unidades/unidad5-colombia.jpg){.unit-detail-img fig-alt="Mosaico rural de pastos, bosque y cultivos en El Retiro, Oriente antioqueño, Colombia"}
+:::
+
+::: {.unit-detail-text}
+Cuando la interpretación se automatiza, se recurre a la **clasificación digital de imágenes**, que asigna cada píxel a una categoría temática con base en su firma espectral. Existen dos grandes enfoques: la clasificación **no supervisada**, en la que algoritmos como *k-means* o ISODATA agrupan los píxeles en clústeres espectrales que luego se etiquetan, y la clasificación **supervisada**, en la que el analista define áreas de entrenamiento representativas de cada categoría y el algoritmo (máxima verosimilitud, mínima distancia, entre otros) asigna el resto de la imagen a esas clases [@richards2006].
+
+Todo proceso de clasificación exige una evaluación de exactitud, típicamente mediante una matriz de confusión y el índice kappa, que comparan el mapa resultante contra puntos de verificación independientes [@richards2006]. En años recientes, la clasificación orientada a objetos (OBIA, *object-based image analysis*) ha ganado terreno frente al análisis pixel a pixel, al agrupar primero píxeles similares en segmentos antes de clasificarlos, lo que resulta especialmente útil en imágenes de muy alta resolución espacial. Un caso colombiano reciente combina Sentinel-2 con aprendizaje profundo (*deep learning*) para clasificar coberturas y usos de la tierra en subcuencas andinas, superando las limitaciones de los clasificadores estadísticos tradicionales en paisajes de alta heterogeneidad como el mosaico de pastos, bosque y cultivos de la imagen [@arrechea2023].
+
+*Imagen 1: mapa global de coberturas terrestres derivado de datos MODIS (satélite Terra). Fuente: Boston University / NASA GSFC (dominio público).*
+
+*Imagen 2 (Colombia): mosaico rural de pastos, bosque y cultivos en el municipio de El Retiro, Oriente antioqueño —el tipo de paisaje heterogéneo que motiva el uso de clasificadores como los de @arrechea2023—. Fuente: Felipe Restrepo Acosta, Wikimedia Commons (CC BY-SA 4.0).*
+:::
+:::
+
+### Unidad 6 · Cobertura y uso de la tierra
+
+::: {.unit-detail .unit-detail-alt}
+::: {.unit-detail-imgs}
+![](../images/unidades/unidad6-cobertura-uso-tierra.jpg){.unit-detail-img fig-alt="Mapa de cobertura terrestre de Estados Unidos, National Land Cover Database (NLCD) 2024"}
+
+![](../images/unidades/unidad6-colombia.jpg){.unit-detail-img fig-alt="Vista aérea del embalse de Guatapé, Antioquia, Colombia, con mosaico de agua, bosque, pastos y asentamientos"}
+:::
+
+::: {.unit-detail-text}
+Es fundamental distinguir dos conceptos que suelen confundirse: la **cobertura de la tierra** (*land cover*) describe el tipo de material biofísico que cubre la superficie —bosque, agua, suelo desnudo, cultivo—, mientras que el **uso de la tierra** (*land use*) describe la actividad socioeconómica que se desarrolla sobre ella —agricultura, área urbana, conservación—, la cual no siempre es observable directamente desde el sensor [@digregorio2000]. La imagen de Guatapé reúne, en un solo cuadro, varias coberturas (agua del embalse, bosque, pastos) y usos (recreación, vivienda campestre) que en la práctica deben delimitarse por separado.
+
+El sistema jerárquico de clasificación del *United States Geological Survey* (USGS), desarrollado por Anderson y colaboradores, organiza las coberturas en niveles (I a IV) de detalle creciente y fue diseñado explícitamente para ser compatible con datos de sensores remotos satelitales y aéreos [@anderson1976]; el mapa de ejemplo (NLCD) es una aplicación directa y vigente de ese enfoque. A nivel internacional, el *Land Cover Classification System* (LCCS) de la FAO ofrece un esquema jerárquico y estandarizado alternativo, pensado para producir mapas de cobertura comparables entre distintos países y sensores [@digregorio2000]. En Colombia, el IDEAM adapta la metodología Corine Land Cover al territorio nacional para producir el Mapa Nacional de Coberturas de la Tierra a escala 1:100 000, cuya más reciente generación incorpora inteligencia artificial y cómputo en la nube para automatizar y actualizar el proceso [@fagua2023]. Ambos enfoques son la base para monitorear procesos como la deforestación y el cambio de uso del suelo en programas forestales y de cambio climático.
+
+*Imagen 1: mapa de cobertura terrestre de Estados Unidos, National Land Cover Database (NLCD) 2024. Fuente: USGS EROS (dominio público).*
+
+*Imagen 2 (Colombia): embalse de Guatapé, Antioquia, con su característico mosaico de agua, bosque, pastos y viviendas de recreo. Fuente: Vincent Lefèvre, Wikimedia Commons (CC BY 2.0).*
+:::
+:::
+
+## Referencias
+
+::: {#refs}
+:::

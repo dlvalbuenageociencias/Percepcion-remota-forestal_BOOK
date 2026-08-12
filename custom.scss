@@ -1,27 +1,35 @@
 /*-- scss:defaults --*/
 
 // ---------------------------------------------------------------
-// Paleta "Azul Universitario" — diseño claro, acentos azul marino
+// Paleta "Satélite Azul" — navy profundo + acentos azur/celeste,
+// look tecnológico ligado a percepción remota e imágenes satelitales
 // ---------------------------------------------------------------
-$navy-950:  #050d1a;
-$navy-900:  #0a1830;   // color principal de títulos y navegación
-$navy-800:  #142c4f;
-$navy-700:  #1c3a63;
-$blue-accent:       #1d4e89;  // enlaces (buen contraste sobre blanco)
-$blue-accent-dark:  #0a1830;
+$navy-950:  #03101f;
+$navy-900:  #0b2a4a;   // color principal: títulos, navegación, textos fuertes
+$navy-800:  #123f6b;
+$navy-700:  #175f97;   // tono medio — degradados de cabecera y tarjetas
 
-$text-body:   #2b313a;
-$text-muted:  #5c6572;
-$bg-page:     #ffffff;
-$bg-subtle:   #f4f6fa;   // sidebar, tarjetas, código
-$border-soft: #dde3ec;
+$azure-600: #1f7fbc;   // enlaces, bordes h2, TOC
+$sky-500:   #2fa8e0;   // acento claro — h3, callouts tip, degradados
+$sky-light: #e0eef8;   // fondo tenue azul — tarjetas, insignias, hover
+$ice-light: #eef5fb;   // fondo muy tenue — sidebar, código
+
+$amber-600: #c98a2e;   // acento tierra, con moderación (aviso / "próximamente")
+$amber-light: #faf1df;
+$amber-text:  #8a5f18;
+
+$text-body:   #1b2430;
+$text-muted:  #56636f;
+$bg-page:     #f9fbfd;   // blanco frío
+$bg-subtle:   $ice-light;
+$border-soft: #d9e3ec;
 
 $body-bg:     $bg-page;
 $body-color:  $text-body;
 
 $primary:     $navy-900;
-$secondary:   $blue-accent;
-$link-color:  $blue-accent;
+$secondary:   $azure-600;
+$link-color:  $azure-600;
 
 $navbar-bg:   $bg-page;
 $navbar-fg:   $navy-900;
@@ -34,13 +42,29 @@ $code-color:  $navy-800;
 
 $border-color: $border-soft;
 
-$toc-color:        $blue-accent;
+$toc-color:        $azure-600;
 $toc-active-border: $navy-900;
 
 $callout-border-scale: 15%;
 
-// Tipografía: serif para cuerpo de texto (look "libro" formal),
-// sans-serif para títulos y navegación.
+// Bootstrap deriva el color de los callouts (ícono + franja del encabezado)
+// de estas variables semánticas. Sin sobreescribirlas, "tip" cae al verde
+// $success por defecto (#02b875) aunque el borde ya esté en azul: de ahí
+// el verde que se colaba en el ícono/encabezado del callout "Consejo".
+$success: $sky-500;
+$info:    $azure-600;
+$warning: $amber-600;
+$danger:  $amber-600;
+
+// Nombres específicos que usa el parcial de callouts de Quarto
+// (se incluyen ambos por compatibilidad entre versiones).
+$callout-color-note:      $azure-600;
+$callout-color-tip:       $sky-500;
+$callout-color-caution:   $navy-900;
+$callout-color-warning:   $amber-600;
+$callout-color-important: $amber-600;
+
+// Tipografía: serif para cuerpo (look "libro"), sans-serif para títulos/nav.
 $font-family-sans-serif: "Segoe UI", -apple-system, system-ui, sans-serif;
 $font-family-monospace: "Cascadia Code", "Consolas", monospace;
 $headings-font-family: $font-family-sans-serif;
@@ -49,13 +73,28 @@ $headings-color: $navy-900;
 
 /*-- scss:rules --*/
 
+@keyframes lineUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes headerSweep {
+  0%   { opacity: 0; transform: translateX(-120%); }
+  12%  { opacity: 1; }
+  100% { opacity: 1; transform: translateX(320%); }
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
   line-height: 1.7;
   color: $text-body;
 }
 
-h1, h2, h3, h4, h5, .quarto-title-banner, .navbar, #quarto-sidebar {
+h1, h2, h3, h4, h5, .navbar, #quarto-sidebar {
   font-family: $font-family-sans-serif;
 }
 
@@ -63,27 +102,172 @@ h1, h2, h3, h4, h5 {
   color: $navy-900;
 }
 
-// Encabezados de sección con línea inferior sutil
+// Encabezados de sección con borde de acento lateral y número en insignia
 h2 {
-  border-bottom: 1px solid $border-soft;
-  padding-bottom: 0.3rem;
+  border-left: 4px solid $azure-600;
+  padding-left: 0.6rem;
+  margin-top: 2.6rem;
 }
 
-.quarto-title-banner {
-  background: $bg-page;
-  border-bottom: 2px solid $navy-900;
+h3 {
+  border-left: 3px solid $sky-500;
+  padding-left: 0.5rem;
+  margin-top: 1.9rem;
 }
 
-.quarto-title-banner h1.title,
-.quarto-title-banner .subtitle {
-  color: $navy-900;
+h2 .header-section-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.9rem;
+  height: 1.9rem;
+  margin-right: 0.5rem;
+  border-radius: 6px;
+  background-color: $navy-900;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  vertical-align: middle;
 }
 
-.quarto-title-meta-heading {
-  color: $blue-accent;
+h3 .header-section-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  margin-right: 0.45rem;
+  border-radius: 5px;
+  background-color: $ice-light;
+  color: $navy-800;
+  font-size: 0.82rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+// ---------------------------------------------------------------
+// Cabecera de título (portada y de cada capítulo)
+// Animación: líneas escalonadas + brillo que barre al final
+// ---------------------------------------------------------------
+#title-block-header.quarto-title-block {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, $navy-900 0%, $navy-700 48%, $sky-500 100%);
+  border-radius: 10px;
+  padding: 2.4rem 2rem 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 14px 34px rgba(3, 16, 31, 0.28);
+}
+
+#title-block-header.quarto-title-block::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.12) 0, transparent 45%);
+  pointer-events: none;
+}
+
+// Brillo que barre el encabezado una vez, después de que aparece el texto
+#title-block-header.quarto-title-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 24%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+  pointer-events: none;
+  opacity: 0;
+  animation: headerSweep 1.1s ease 0.6s both;
+}
+
+#title-block-header .quarto-title,
+#title-block-header .quarto-title-meta {
+  position: relative;
+  z-index: 1;
+}
+
+// Título y subtítulo aparecen como líneas escalonadas
+#title-block-header .quarto-title > .title,
+#title-block-header .quarto-title > .subtitle {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: lineUp 0.5s ease both;
+}
+
+#title-block-header .quarto-title > .title {
+  animation-delay: 0.05s;
+}
+
+#title-block-header .quarto-title > .subtitle {
+  animation-delay: 0.2s;
+}
+
+#title-block-header .quarto-title-meta {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: lineUp 0.5s ease 0.35s both;
+}
+
+#title-block-header .title {
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+#title-block-header .chapter-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 0.6rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  font-size: 1.3rem;
+  vertical-align: middle;
+}
+
+#title-block-header .subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 400;
+}
+
+#title-block-header .quarto-title-meta-heading {
+  color: rgba(255, 255, 255, 0.6);
   text-transform: uppercase;
-  letter-spacing: 0.03em;
-  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  font-size: 0.78rem;
+}
+
+#title-block-header .quarto-title-meta-contents,
+#title-block-header .quarto-title-meta-contents p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+// Insignia pequeña del número de capítulo fuera de la cabecera
+.chapter-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4rem;
+  height: 1.4rem;
+  padding: 0 0.3rem;
+  border-radius: 4px;
+  background-color: $ice-light;
+  color: $navy-900;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+// ---------------------------------------------------------------
+// Navegación
+// ---------------------------------------------------------------
+.navbar {
+  box-shadow: 0 2px 14px rgba(3, 16, 31, 0.08);
+  border-bottom: 3px solid;
+  border-image: linear-gradient(90deg, $navy-900, $azure-600, $sky-500) 1;
 }
 
 // Sidebar de navegación (capítulos)
@@ -94,12 +278,22 @@ h2 {
 
 .sidebar-navigation .sidebar-item a {
   color: $text-muted;
+  border-left: 3px solid transparent;
+  border-radius: 0 4px 4px 0;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, padding-left 0.15s ease;
 }
 
-.sidebar-navigation .sidebar-item a:hover,
+.sidebar-navigation .sidebar-item a:hover {
+  color: $navy-900;
+  background-color: $sky-light;
+  padding-left: 0.35rem;
+}
+
 .sidebar-navigation .sidebar-item.active > a {
   color: $navy-900;
-  font-weight: 600;
+  font-weight: 700;
+  background-color: $sky-light;
+  border-left-color: $azure-600;
 }
 
 .sidebar-title {
@@ -116,21 +310,128 @@ h2 {
   font-weight: 600;
 }
 
-// Tarjetas / callouts: bordes redondeados y sombra suave
-.callout {
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(10, 24, 48, 0.08);
+// ---------------------------------------------------------------
+// Texto: enlaces, citas
+// ---------------------------------------------------------------
+a {
+  text-decoration-color: rgba(31, 127, 188, 0.35);
+  text-underline-offset: 2px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 
+a:hover {
+  color: $navy-900;
+  text-decoration-color: $navy-900;
+}
+
+strong {
+  color: $navy-900;
+}
+
+blockquote {
+  position: relative;
+  border-left: 4px solid $sky-500;
+  background-color: $bg-subtle;
+  border-radius: 0 8px 8px 0;
+  padding: 0.8rem 1.2rem 0.8rem 2.4rem;
+  color: $text-body;
+  font-style: italic;
+}
+
+blockquote::before {
+  content: "\201C";
+  position: absolute;
+  left: 0.5rem;
+  top: -0.1rem;
+  font-family: Georgia, serif;
+  font-size: 2.6rem;
+  font-style: normal;
+  line-height: 1;
+  color: $sky-500;
+  opacity: 0.55;
+}
+
+// ---------------------------------------------------------------
+// Tarjetas / callouts: bordes redondeados, sombra y tinte según tipo
+// ---------------------------------------------------------------
+.callout {
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(3, 16, 31, 0.08);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.callout:hover {
+  box-shadow: 0 8px 22px rgba(3, 16, 31, 0.12);
+}
+
+.callout .callout-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+div.callout-note {
+  border-left-color: $azure-600 !important;
+  background: linear-gradient(135deg, rgba(31, 127, 188, 0.06) 0%, transparent 55%);
+}
+
+div.callout-tip {
+  border-left-color: $sky-500 !important;
+  background: linear-gradient(135deg, rgba(47, 168, 224, 0.08) 0%, transparent 55%);
+}
+
+div.callout-important,
+div.callout-warning {
+  border-left-color: $amber-600 !important;
+  background: linear-gradient(135deg, rgba(201, 138, 46, 0.10) 0%, transparent 55%);
+}
+
+div.callout-caution {
+  border-left-color: $navy-900 !important;
+  background: linear-gradient(135deg, rgba(11, 42, 74, 0.06) 0%, transparent 55%);
+}
+
+// Red de seguridad: fuerza el fondo de la franja de título de cada callout
+// a nuestra paleta, por si el bootstrap del tema trae su propio tinte
+// (p. ej. el verde $success por defecto detrás de "tip").
+.callout-note.callout-style-default > .callout-header {
+  background-color: $ice-light !important;
+}
+
+.callout-tip.callout-style-default > .callout-header {
+  background-color: $sky-light !important;
+}
+
+.callout-caution.callout-style-default > .callout-header,
+.callout-warning.callout-style-default > .callout-header,
+.callout-important.callout-style-default > .callout-header {
+  background-color: $amber-light !important;
+}
+
+// ---------------------------------------------------------------
 // Tablas
+// ---------------------------------------------------------------
 .table, table {
   --bs-table-bg: transparent;
-  border-color: $border-soft !important;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid $border-soft !important;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(3, 16, 31, 0.06);
 }
 
 thead {
-  border-bottom: 2px solid $navy-900 !important;
-  color: $navy-900;
+  background-color: $navy-900;
+  color: #ffffff;
+}
+
+tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+tbody tr:hover {
+  background-color: $sky-light;
 }
 
 // Bloques de código
@@ -141,18 +442,30 @@ pre.sourceCode, div.sourceCode {
 
 // Pie de página
 .page-footer {
-  background-color: $bg-subtle;
-  border-top: 1px solid $border-soft;
-  color: $text-muted;
+  background-color: $navy-900;
+  border-top: none;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.page-footer a {
+  color: rgba(255, 255, 255, 0.92);
 }
 
 // Imagen grande de bienvenida / cabecera de capítulo
 .cover-banner,
 .chapter-banner {
+  position: relative;
   width: 100%;
   border-radius: 10px;
   margin: 1.5rem 0;
-  box-shadow: 0 10px 30px rgba(10, 24, 48, 0.18);
+  box-shadow: 0 10px 30px rgba(3, 16, 31, 0.18);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cover-banner:hover,
+.chapter-banner:hover {
+  transform: scale(1.012);
+  box-shadow: 0 16px 38px rgba(3, 16, 31, 0.24);
 }
 
 .chapter-banner {
@@ -163,4 +476,290 @@ pre.sourceCode, div.sourceCode {
 .cover-banner {
   max-height: 480px;
   object-fit: cover;
+}
+
+// ---------------------------------------------------------------
+// Tarjetas de unidad (portada)
+// ---------------------------------------------------------------
+.unit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.1rem;
+  margin: 2rem 0 2.5rem;
+}
+
+.unit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  position: relative;
+  padding: 1.4rem 1.3rem 1.5rem;
+  background-color: #ffffff;
+  border: 1px solid $border-soft;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(3, 16, 31, 0.06);
+  text-decoration: none !important;
+  color: $text-body;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease,
+              opacity 0.5s ease, transform 0.5s ease;
+
+  // estado inicial para la animación de aparición al hacer scroll
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+.unit-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.unit-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, $navy-700, $sky-500);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+a.unit-card:hover,
+a.unit-card:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(3, 16, 31, 0.14);
+  border-color: $sky-500;
+}
+
+a.unit-card:hover::before,
+a.unit-card:focus-visible::before {
+  transform: scaleX(1);
+}
+
+.unit-card:not(a) {
+  cursor: default;
+}
+
+.unit-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 9px;
+  background-color: $sky-light;
+  color: $navy-800;
+  font-size: 1.3rem;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+a.unit-card:hover .unit-card-icon,
+a.unit-card:focus-visible .unit-card-icon {
+  background-color: $navy-900;
+  color: #ffffff;
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.unit-card-num {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: $azure-600;
+}
+
+.unit-card-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: $navy-900;
+  border: none;
+  padding: 0;
+  position: relative;
+  display: inline-block;
+}
+
+// Subrayado que crece bajo el título de la tarjeta, tras aparecer
+.unit-card-underline {
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, $navy-700, $sky-500);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s ease;
+}
+
+.unit-card-underline.is-visible {
+  transform: scaleX(1);
+}
+
+.unit-card-desc {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: $text-muted;
+  font-family: $font-family-sans-serif;
+  flex-grow: 1;
+}
+
+.unit-card-status {
+  align-self: flex-start;
+  margin-top: 0.3rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.status-available {
+  background-color: $sky-light;
+  color: $navy-800;
+}
+
+.status-pending {
+  background-color: $amber-light;
+  color: $amber-text;
+}
+
+// ---------------------------------------------------------------
+// Utilidad genérica de aparición progresiva al hacer scroll
+// ---------------------------------------------------------------
+.reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+// ---------------------------------------------------------------
+// Resaltado de texto (mismo estilo que la diapositiva 2 de la
+// presentación original: rojo institucional, negrita y subrayado)
+// Uso en el .qmd: [texto a resaltar]{.resaltado}
+// ---------------------------------------------------------------
+.resaltado {
+  color: #c00000;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .unit-card,
+  .unit-card-underline,
+  .reveal,
+  #title-block-header.quarto-title-block::before,
+  #title-block-header .quarto-title > .title,
+  #title-block-header .quarto-title > .subtitle,
+  #title-block-header .quarto-title-meta {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+// ---------------------------------------------------------------
+// Paneles de unidad (Contenido del curso): imagen + texto en tarjeta
+// ---------------------------------------------------------------
+.unit-detail {
+  display: flex;
+  align-items: stretch;
+  background-color: #ffffff;
+  border: 1px solid $border-soft;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 14px rgba(3, 16, 31, 0.07);
+  margin: 1.25rem 0 2rem;
+}
+
+.unit-detail-alt {
+  flex-direction: row-reverse;
+}
+
+.unit-detail-imgs {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 300px;
+  width: 300px;
+}
+
+.unit-detail-img {
+  width: 100%;
+  flex: 1 1 50%;
+  height: auto;
+  min-height: 140px;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: cover;
+}
+
+.unit-detail-imgs .unit-detail-img:first-child {
+  border-bottom: 2px solid $bg-page;
+}
+
+.unit-detail-text {
+  flex: 1 1 320px;
+  padding: 1.5rem 1.75rem;
+}
+
+.unit-detail-text p {
+  margin-bottom: 0.9rem;
+}
+
+// Líneas de crédito de imagen: párrafos que son enteramente cursiva
+// (sintaxis "*Imagen N: ...*" en el .qmd)
+.unit-detail-text p:has(> em:only-child) {
+  color: $text-muted;
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-bottom: 0.4rem;
+}
+
+.unit-detail-text p:has(> em:only-child):last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .unit-detail,
+  .unit-detail-alt {
+    flex-direction: column;
+  }
+  .unit-detail-imgs {
+    flex-direction: row;
+    width: 100%;
+    flex-basis: auto;
+  }
+  .unit-detail-img {
+    min-height: 140px;
+    max-height: 180px;
+  }
+  .unit-detail-imgs .unit-detail-img:first-child {
+    border-bottom: none;
+    border-right: 2px solid $bg-page;
+  }
+}
+
+// ---------------------------------------------------------------
+// Bibliografía generada por Quarto/Pandoc ({#refs})
+// ---------------------------------------------------------------
+#refs {
+  font-size: 0.92rem;
+  color: $text-body;
+}
+
+#refs .csl-entry {
+  padding-left: 1.6rem;
+  text-indent: -1.6rem;
+  margin-bottom: 0.8rem;
 }

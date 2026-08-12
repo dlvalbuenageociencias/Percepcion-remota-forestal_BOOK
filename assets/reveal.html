@@ -1,0 +1,42 @@
+<script>
+// Animación de aparición al hacer scroll para tarjetas de unidad
+// y cualquier elemento marcado con la clase "reveal".
+(function () {
+  var targets = document.querySelectorAll(".unit-card, .reveal");
+  if (!targets.length) return;
+
+  function revealUnderline(card) {
+    var underline = card.querySelector(".unit-card-underline");
+    if (underline) underline.classList.add("is-visible");
+  }
+
+  if (!("IntersectionObserver" in window)) {
+    targets.forEach(function (el) {
+      el.classList.add("is-visible");
+      revealUnderline(el);
+    });
+    return;
+  }
+
+  var observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry, i) {
+        if (entry.isIntersecting) {
+          var el = entry.target;
+          var delay = (i % 6) * 60;
+          setTimeout(function () {
+            el.classList.add("is-visible");
+            // el subrayado del título crece un poco después de que
+            // la tarjeta y su ícono terminan de aparecer
+            setTimeout(function () { revealUnderline(el); }, 350);
+          }, delay);
+          observer.unobserve(el);
+        }
+      });
+    },
+    { threshold: 0.15, rootMargin: "0px 0px -40px 0px" }
+  );
+
+  targets.forEach(function (el) { observer.observe(el); });
+})();
+</script>

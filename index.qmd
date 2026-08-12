@@ -20,17 +20,67 @@ Revisa el capítulo correspondiente **antes** de cada clase magistral y vuelve a
 
 ## Estructura del curso (2026-I)
 
-| Unidad | Tema |
-|:---|:---|
-| 0 | Presentación de la asignatura |
-| 1 | Conceptos básicos de percepción remota |
-| 2 | Conceptos generales de fotogrametría |
-| 3 | Sistemas de sensores de percepción remota |
-| 4 | Metodología para la interpretación de imágenes de sensores remotos |
-| 5 | Interpretación de imágenes de sensores remotos |
-| 6 | Cobertura y uso de la tierra |
+Cada tarjeta corresponde a una unidad didáctica. Las unidades disponibles enlazan directamente al capítulo; las demás se irán habilitando a lo largo del semestre.
 
-: Unidades didácticas del curso {.striped}
+::: {.unit-grid}
+
+<a class="unit-card" href="chapters/01-presentacion-asignatura.html">
+  <div class="unit-card-icon"><i class="bi bi-flag-fill"></i></div>
+  <span class="unit-card-num">Unidad 0</span>
+  <h3 class="unit-card-title">Presentación de la asignatura<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Metodología, calendario, evaluación y reglamento del curso.</p>
+  <span class="unit-card-status status-available">Disponible</span>
+</a>
+
+<div class="unit-card">
+  <div class="unit-card-icon"><i class="bi bi-broadcast"></i></div>
+  <span class="unit-card-num">Unidad 1</span>
+  <h3 class="unit-card-title">Conceptos básicos de percepción remota<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Definición, aplicaciones, componentes del sistema, tipos de sensores y plataformas.</p>
+  <span class="unit-card-status status-pending">Próximamente</span>
+</div>
+
+<div class="unit-card">
+  <div class="unit-card-icon"><i class="bi bi-camera-fill"></i></div>
+  <span class="unit-card-num">Unidad 2</span>
+  <h3 class="unit-card-title">Conceptos generales de fotogrametría<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Cámaras fotogramétricas, escala de fotografía aérea y visión estereoscópica.</p>
+  <span class="unit-card-status status-pending">Próximamente</span>
+</div>
+
+<div class="unit-card">
+  <div class="unit-card-icon"><i class="bi bi-hdd-network"></i></div>
+  <span class="unit-card-num">Unidad 3</span>
+  <h3 class="unit-card-title">Sistemas de sensores de percepción remota<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Clasificación de sensores, imágenes de satélite y resolución.</p>
+  <span class="unit-card-status status-pending">Próximamente</span>
+</div>
+
+<div class="unit-card">
+  <div class="unit-card-icon"><i class="bi bi-diagram-3-fill"></i></div>
+  <span class="unit-card-num">Unidad 4</span>
+  <h3 class="unit-card-title">Metodología para la interpretación de imágenes<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Procedimientos y criterios para interpretar imágenes de sensores remotos.</p>
+  <span class="unit-card-status status-pending">Próximamente</span>
+</div>
+
+<div class="unit-card">
+  <div class="unit-card-icon"><i class="bi bi-eye-fill"></i></div>
+  <span class="unit-card-num">Unidad 5</span>
+  <h3 class="unit-card-title">Interpretación de imágenes de sensores remotos<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Aplicación práctica de la metodología de interpretación.</p>
+  <span class="unit-card-status status-pending">Próximamente</span>
+</div>
+
+<div class="unit-card">
+  <div class="unit-card-icon"><i class="bi bi-tree-fill"></i></div>
+  <span class="unit-card-num">Unidad 6</span>
+  <h3 class="unit-card-title">Cobertura y uso de la tierra<span class="unit-card-underline"></span></h3>
+  <p class="unit-card-desc">Clasificación de coberturas y usos del suelo a partir de sensores remotos.</p>
+  <span class="unit-card-status status-pending">Próximamente</span>
+</div>
+
+:::
 
 ---
 
