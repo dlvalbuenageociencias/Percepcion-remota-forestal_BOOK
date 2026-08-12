@@ -1,0 +1,122 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Percepción Remota e Interpretación de Imágenes",
+    "section": "",
+    "text": "Bienvenida\nEste es el libro-guía del curso Percepción Remota e Interpretación de Imágenes, del programa de Ingeniería Forestal, Facultad de Medio Ambiente y Recursos Naturales.\nAquí se reúne, de forma progresiva a lo largo del semestre, el contenido teórico, los laboratorios, las figuras, ilustraciones, animaciones y enlaces de video de cada tema visto en clase.",
+    "crumbs": [
+      "Bienvenida"
+    ]
+  },
+  {
+    "objectID": "index.html#cómo-usar-este-libro",
+    "href": "index.html#cómo-usar-este-libro",
+    "title": "Percepción Remota e Interpretación de Imágenes",
+    "section": "¿Cómo usar este libro?",
+    "text": "¿Cómo usar este libro?\n\nEl menú lateral izquierdo lista los capítulos disponibles: cada uno corresponde a un tema o unidad didáctica del curso.\nLa tabla de contenido de la derecha permite saltar directamente a una sección dentro del capítulo que estás leyendo.\nUsa el buscador (ícono de lupa en la parte superior) para encontrar un término específico en todo el libro.\n\n\n\n\n\n\n\nTipConsejo\n\n\n\nRevisa el capítulo correspondiente antes de cada clase magistral y vuelve a él después del laboratorio, para repasar con las figuras y enlaces incluidos.",
+    "crumbs": [
+      "Bienvenida"
+    ]
+  },
+  {
+    "objectID": "index.html#estructura-del-curso-2026-i",
+    "href": "index.html#estructura-del-curso-2026-i",
+    "title": "Percepción Remota e Interpretación de Imágenes",
+    "section": "Estructura del curso (2026-I)",
+    "text": "Estructura del curso (2026-I)\nCada tarjeta corresponde a una unidad didáctica. Las unidades disponibles enlazan directamente al capítulo; las demás se irán habilitando a lo largo del semestre.\n\n\n\n\n\nUnidad 0\n\nPresentación de la asignatura\n\n\nMetodología, calendario, evaluación y reglamento del curso.\n\nDisponible \n\n\n\n\nUnidad 1\n\nConceptos básicos de percepción remota\n\n\nDefinición, aplicaciones, componentes del sistema, tipos de sensores y plataformas.\n\nPróximamente\n\n\n\n\n\nUnidad 2\n\nConceptos generales de fotogrametría\n\n\nCámaras fotogramétricas, escala de fotografía aérea y visión estereoscópica.\n\nPróximamente\n\n\n\n\n\nUnidad 3\n\nSistemas de sensores de percepción remota\n\n\nClasificación de sensores, imágenes de satélite y resolución.\n\nPróximamente\n\n\n\n\n\nUnidad 4\n\nMetodología para la interpretación de imágenes\n\n\nProcedimientos y criterios para interpretar imágenes de sensores remotos.\n\nPróximamente\n\n\n\n\n\nUnidad 5\n\nInterpretación de imágenes de sensores remotos\n\n\nAplicación práctica de la metodología de interpretación.\n\nPróximamente\n\n\n\n\n\nUnidad 6\n\nCobertura y uso de la tierra\n\n\nClasificación de coberturas y usos del suelo a partir de sensores remotos.\n\nPróximamente\n\n\n\nProfesor: Ing. F. David Valbuena Programa: Ingeniería Forestal Facultad: Medio Ambiente y Recursos Naturales",
+    "crumbs": [
+      "Bienvenida"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html",
+    "href": "chapters/01-presentacion-asignatura.html",
+    "title": "1  Presentación de la Asignatura",
+    "section": "",
+    "text": "1.1 Información general",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#información-general",
+    "href": "chapters/01-presentacion-asignatura.html#información-general",
+    "title": "1  Presentación de la Asignatura",
+    "section": "",
+    "text": "Curso\nSensores Remotos e Interpretación de Imágenes\n\n\nPrograma\nCiencias Forestales\n\n\nFacultad\nMedio Ambiente y Recursos Naturales\n\n\nProfesor\nIng. F. David Valbuena\n\n\nPeriodo académico\n2026-III",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#metodología-de-clases",
+    "href": "chapters/01-presentacion-asignatura.html#metodología-de-clases",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.2 Metodología de clases",
+    "text": "1.2 Metodología de clases\nEl curso combina tres tipos de actividad:\n\nClases magistrales, en las aulas asignadas.\nEjercicios prácticos, desarrollados en equipos especializados y con software especializado (equipos personales y laboratorio).\nTalleres, en grupos conformados para la asignatura.\nPráctica académica, como actividad evaluativa independiente.\n\nComo material de apoyo (ayudas) se entregarán presentaciones, ejercicios prácticos, videos tutoriales, guías digitales y guías en TIC.\n\n\n\n\n\n\nTipSoftware del curso\n\n\n\nEl manejo de software es trabajo propio de cada estudiante, fuera del horario de clase. Se trabajará principalmente con:\n\nQGIS — https://qgis.org/\nArcGIS Pro — https://www.esri.com/en-us/arcgis/products/arcgis-pro/overview",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#calendario-académico-2026-iii",
+    "href": "chapters/01-presentacion-asignatura.html#calendario-académico-2026-iii",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.3 Calendario académico 2026-III",
+    "text": "1.3 Calendario académico 2026-III\n\nFechas clave del semestre\n\n\nActividad\nFecha\n\n\n\n\nPrimer parcial\nViernes, 11 de septiembre de 2026\n\n\nPráctica académica\nMiércoles, 07 de octubre de 2026\n\n\nSegundo parcial\nViernes, 06 de noviembre de 2026\n\n\nExamen final\nLunes, 02 de diciembre de 2026",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#evaluación",
+    "href": "chapters/01-presentacion-asignatura.html#evaluación",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.4 Evaluación",
+    "text": "1.4 Evaluación\n\nDistribución porcentual de la nota\n\n\nComponente\nPorcentaje\nModalidad\n\n\n\n\nPrimer parcial\n15%\nPresencial\n\n\nSegundo parcial\n15%\nPresencial o taller\n\n\nTalleres, quices, etc.\n15%\n—\n\n\nAsistencia (clases magistrales)\n10%\n—\n\n\nPráctica académica\n15%\n—\n\n\nExamen final\n30%\nExamen final - taller final",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#reglamento-del-curso",
+    "href": "chapters/01-presentacion-asignatura.html#reglamento-del-curso",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.5 Reglamento del curso",
+    "text": "1.5 Reglamento del curso\n\n\n\n\n\n\nPrecauciónRegistro en el Aula Virtual\n\n\n\nRegistro obligatorio con clave FI_2026-3, hasta el 14 de agosto de 2026 (antes de iniciar clases). Esta actividad tiene nota.\n\n\n\nGrupos de trabajo\n\nSe conforman grupos de trabajo de máximo 3 estudiantes. Los grupos pueden conformarse en cada una de las actividades propuestas (Variables).\nNo se permiten grupos con estudiantes de diferentes horarios.\n\n\n\nAsistencia\n\nLa asistencia es obligatoria los días que se programen clases.\nNo se puede asistir a las clases de un grupo distinto al asignado: cada estudiante debe asistir en su horario.\nLas clases son presenciales en las aulas asignadas; no es necesario preguntar en cada sesión si será presencial, salvo que se indique lo contrario.\nLas excusas solo se aceptan si tienen un carácter válido ante la UD.\nLa lista de asistencia se cierra 15 minutos después de iniciada la clase.\n\n\n\n\n\n\n\nAdvertenciaPérdida de la asignatura por fallas\n\n\n\nNo se asigna pérdida por fallas como medida alterna para perder la asignatura: se pierde por fallas al alcanzar el 30% de inasistencia.\n\n\n\n\nConducta en clase\n\nNo se permite dormir en clase (en tal caso, se debe salir del salón).\nNo se permite el uso constante del celular u otros dispositivos electrónicos que distraigan el desarrollo de la clase; esto puede tener sanciones en la nota.\nSe espera disposición para aprender y analizar.\n\n\n\nPolítica de ayudas\nEl acompañamiento y las ayudas adicionales fuera de clase (asesorías, resolución de dudas, tiempo extra) están directamente condicionados a la asistencia, el cumplimiento y la participación de cada estudiante en el curso.\n\n\n\n\n\n\nSI — Asistencia + cumplimiento + participación\n\n\n\n\n\n\n\nMmmhhh… — Caso dudoso\n\n\n\n\n\n\n\nNO — Baja asistencia + no cumplimiento + baja participación",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#resultados-de-la-asignatura",
+    "href": "chapters/01-presentacion-asignatura.html#resultados-de-la-asignatura",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.6 Resultados de la asignatura",
+    "text": "1.6 Resultados de la asignatura\nCon los datos históricos de estudiantes del curso (horas de clase, horas de trabajo independiente y nota final), se evalúa la relación entre el tiempo invertido y el desempeño alcanzado. Pasa el cursor sobre cualquier punto de las gráficas para ver el detalle de cada estudiante.\n\nHoras de clase vs. nota final\nRelación entre la asistencia a clase y la nota final, con su ajuste de regresión lineal.\n\n\n                            \n                                            \n\n\nEn promedio, cada hora de clase se asocia con un incremento de 0.285 puntos en la nota final (R² = 0.734).\n\n\nHoras de trabajo del estudiante vs. nota final\nA diferencia de la asistencia, el trabajo independiente muestra un comportamiento de saturación: la nota sube rápido al inicio y luego se estabiliza. Se compararon tres modelos de crecimiento (logístico, Gompertz y Von Bertalanffy) y se seleccionó el de mejor ajuste según su AIC.\n\n\n                            \n                                            \n\n\nSe puede hacer clic en los nombres de la leyenda para mostrar u ocultar cada curva y comparar los tres modelos.\n\n\nFórmula de resultado de la asignatura\nPonderando ambos componentes, el resultado de la asignatura se estima como:\n\\[\n\\text{Resultado Asignatura} = 0.2 \\times \\text{Clase Magistral} + 0.8 \\times \\text{Trabajo Estudiante}\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#contenido-del-curso",
+    "href": "chapters/01-presentacion-asignatura.html#contenido-del-curso",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.7 Contenido del curso",
+    "text": "1.7 Contenido del curso\nEl curso se organiza en seis unidades didácticas, que se irán publicando como capítulos de este libro a lo largo del semestre. A continuación se presenta una caracterización más profunda de cada una, con sus referencias académicas.\n\nUnidad 1 · Conceptos básicos de percepción remota\n\n\n\n\n\n\nLa percepción remota (o teledetección) es la ciencia y la técnica de obtener información sobre un objeto, área o fenómeno a través del análisis de datos adquiridos por un dispositivo que no está en contacto físico con lo observado (Lillesand et al. 2015). El vínculo entre el sensor y la superficie terrestre es la radiación electromagnética: la energía —proveniente del sol en los sistemas pasivos, o emitida por el propio sensor en los sistemas activos como el radar— interactúa con la atmósfera y con los objetos de la superficie (reflexión, absorción, transmisión) antes de ser captada y registrada (Chuvieco Salinero 2008).\nTodo sistema de percepción remota comparte los mismos componentes: una fuente de energía, la atmósfera como medio de propagación, el objeto o cobertura de interés, el sensor, la plataforma que lo transporta (satélite, aeronave o dron) y, finalmente, los procesos de transmisión, procesamiento e interpretación de los datos (Chuvieco Salinero 2008). Comprender esta cadena es la base para todas las unidades siguientes: desde la fotogrametría hasta la clasificación de coberturas del suelo.\nImagen 1: “Blue Marble”, mosaico de la Tierra obtenido con el instrumento VIIRS del satélite Suomi NPP. Fuente: NASA/USGS (dominio público).\nImagen 2 (Colombia): Barranquilla y la desembocadura del río Magdalena en el mar Caribe, con su pluma de sedimentos claramente visible. Satélite Sentinel-2. Fuente: Copernicus Sentinel data (2022), procesada por la ESA.\n\n\n\n\nUnidad 2 · Conceptos generales de fotogrametría\n\n\n\n\n\n\nLa fotogrametría es la ciencia y tecnología que permite obtener mediciones confiables (posición, forma, tamaño) a partir de fotografías y otros registros de energía electromagnética, además de información cualitativa mediante su interpretación (Wolf et al. 2014). Su aplicación clásica es la fotografía aérea, capturada con cámaras métricas especializadas que garantizan una geometría de proyección conocida y corregible.\nUn concepto central es la visión estereoscópica: cuando dos fotografías consecutivas de una misma franja de vuelo se traslapan (típicamente 60% de recubrimiento longitudinal y 30% transversal), es posible observarlas en pareja —como en la imagen— y reconstruir la percepción de profundidad y relieve del terreno mediante el fenómeno de la paralaje estereoscópica (Wolf et al. 2014). Sobre esta base se calculan escalas de foto, modelos digitales de elevación y ortofotos, insumos fundamentales para la cartografía forestal. En Colombia, el Instituto Geográfico Agustín Codazzi (IGAC) ha acumulado más de 70 años de vuelos fotogramétricos sobre el territorio nacional, hoy disponibles como datos abiertos bajo licencia CC-BY 4.0.\nImagen 1: par estereoscópico de fotografías aéreas tomadas sobre Villanueva, Nuevo México, en 1984 (escala original 1:24 000). Fuente: USGS (dominio público).\nImagen 2 (Colombia): fotografía aérea de un sector urbano de Bogotá (antigua fábrica de Bavaria, localidad de Kennedy). Fuente: Felipe Restrepo Acosta, Wikimedia Commons (CC BY-SA 4.0).\n\n\n\n\nUnidad 3 · Sistemas de sensores de percepción remota\n\n\n\n\n\n\nLos sensores remotos se clasifican, en primer lugar, según su fuente de energía: los sensores pasivos registran la radiación reflejada o emitida naturalmente por la escena (cámaras ópticas, radiómetros), mientras que los sensores activos —como el radar (SAR) o el LiDAR— emiten su propia energía y miden la señal de retorno (Chuvieco Salinero 2008). También se distinguen por su resolución espectral, desde sensores pancromáticos (una sola banda ancha) hasta multiespectrales e hiperespectrales (decenas o cientos de bandas angostas) (Lillesand et al. 2015).\nEstos sensores operan sobre distintas plataformas —satelitales, aerotransportadas, drones (UAV) e incluso naves tripuladas— y varían en cuatro tipos de resolución que determinan su aptitud para cada aplicación forestal: espacial (tamaño de píxel), espectral (número y ancho de bandas), radiométrica (niveles de gris distinguibles) y temporal (frecuencia de revisita) (Lillesand et al. 2015). Programas como Landsat (resolución de 30 m y el registro continuo más largo de la Tierra desde 1972) o Sentinel-2 (10 m, programa Copernicus de la ESA) son referencia obligada para el monitoreo forestal.\nImagen 1: mosaico de la isla de Hawái, satélites Landsat 8 y 9. Fuente: NASA/USGS Landsat (dominio público).\nImagen 2 (Colombia): macizo de la Sierra Nevada de Santa Marta, fotografiado a mano por astronautas a bordo de la Estación Espacial Internacional —una plataforma de percepción remota tripulada, distinta del satélite o el avión—. Fuente: NASA (dominio público).\n\n\n\n\nUnidad 4 · Metodología para la interpretación de imágenes de sensores remotos\n\n\n\n\n\n\nAntes de clasificar una imagen digitalmente, el intérprete humano se apoya en un conjunto de elementos de interpretación visual que permiten distinguir coberturas y objetos: tono o color, textura, patrón, forma, tamaño, sombra y sitio o asociación con el entorno (Lillesand et al. 2015). En la imagen de ejemplo, el contraste de color entre el cultivo florecido y los paneles solares, junto con el patrón geométrico de estos últimos, ilustra cómo estos elementos se combinan para identificar coberturas sin necesidad de un solo píxel de información espectral aislado.\nLa metodología de interpretación sigue, en general, una secuencia lógica: detección de un objeto o patrón, identificación de qué es, análisis de su distribución espacial, deducción de procesos o relaciones asociadas, clasificación en categorías y, finalmente, verificación en campo (ground truth) que confirme o corrija la interpretación (Lillesand et al. 2015). Esta secuencia es la que se aplicará, unidad tras unidad, sobre imágenes de cobertura forestal. El caso colombiano de la imagen 2 es un ejemplo escolar de esta metodología: el patrón geométrico regular de parches claros dentro de la matriz boscosa oscura —tono, textura y forma claramente distintos del bosque continuo— permite identificar de inmediato zonas de tala para uso agropecuario.\nImagen 1: campo de amapolas junto a una planta solar en California, satélite Landsat 9 (15 de abril de 2023). Fuente: NASA/USGS Landsat (dominio público).\nImagen 2 (Colombia): fragmentación del bosque amazónico por deforestación en el departamento del Guaviare, 2016, satélite Sentinel-2. Fuente: Copernicus Sentinel data (2016), procesada por la ESA.\n\n\n\n\nUnidad 5 · Interpretación de imágenes de sensores remotos\n\n\n\n\n\n\nCuando la interpretación se automatiza, se recurre a la clasificación digital de imágenes, que asigna cada píxel a una categoría temática con base en su firma espectral. Existen dos grandes enfoques: la clasificación no supervisada, en la que algoritmos como k-means o ISODATA agrupan los píxeles en clústeres espectrales que luego se etiquetan, y la clasificación supervisada, en la que el analista define áreas de entrenamiento representativas de cada categoría y el algoritmo (máxima verosimilitud, mínima distancia, entre otros) asigna el resto de la imagen a esas clases (Richards y Jia 2006).\nTodo proceso de clasificación exige una evaluación de exactitud, típicamente mediante una matriz de confusión y el índice kappa, que comparan el mapa resultante contra puntos de verificación independientes (Richards y Jia 2006). En años recientes, la clasificación orientada a objetos (OBIA, object-based image analysis) ha ganado terreno frente al análisis pixel a pixel, al agrupar primero píxeles similares en segmentos antes de clasificarlos, lo que resulta especialmente útil en imágenes de muy alta resolución espacial. Un caso colombiano reciente combina Sentinel-2 con aprendizaje profundo (deep learning) para clasificar coberturas y usos de la tierra en subcuencas andinas, superando las limitaciones de los clasificadores estadísticos tradicionales en paisajes de alta heterogeneidad como el mosaico de pastos, bosque y cultivos de la imagen (Arrechea-Castillo et al. 2023).\nImagen 1: mapa global de coberturas terrestres derivado de datos MODIS (satélite Terra). Fuente: Boston University / NASA GSFC (dominio público).\nImagen 2 (Colombia): mosaico rural de pastos, bosque y cultivos en el municipio de El Retiro, Oriente antioqueño —el tipo de paisaje heterogéneo que motiva el uso de clasificadores como los de Arrechea-Castillo et al. (2023)—. Fuente: Felipe Restrepo Acosta, Wikimedia Commons (CC BY-SA 4.0).\n\n\n\n\nUnidad 6 · Cobertura y uso de la tierra\n\n\n\n\n\n\nEs fundamental distinguir dos conceptos que suelen confundirse: la cobertura de la tierra (land cover) describe el tipo de material biofísico que cubre la superficie —bosque, agua, suelo desnudo, cultivo—, mientras que el uso de la tierra (land use) describe la actividad socioeconómica que se desarrolla sobre ella —agricultura, área urbana, conservación—, la cual no siempre es observable directamente desde el sensor (Di Gregorio y Jansen 2000). La imagen de Guatapé reúne, en un solo cuadro, varias coberturas (agua del embalse, bosque, pastos) y usos (recreación, vivienda campestre) que en la práctica deben delimitarse por separado.\nEl sistema jerárquico de clasificación del United States Geological Survey (USGS), desarrollado por Anderson y colaboradores, organiza las coberturas en niveles (I a IV) de detalle creciente y fue diseñado explícitamente para ser compatible con datos de sensores remotos satelitales y aéreos (Anderson et al. 1976); el mapa de ejemplo (NLCD) es una aplicación directa y vigente de ese enfoque. A nivel internacional, el Land Cover Classification System (LCCS) de la FAO ofrece un esquema jerárquico y estandarizado alternativo, pensado para producir mapas de cobertura comparables entre distintos países y sensores (Di Gregorio y Jansen 2000). En Colombia, el IDEAM adapta la metodología Corine Land Cover al territorio nacional para producir el Mapa Nacional de Coberturas de la Tierra a escala 1:100 000, cuya más reciente generación incorpora inteligencia artificial y cómputo en la nube para automatizar y actualizar el proceso (Fagua et al. 2023). Ambos enfoques son la base para monitorear procesos como la deforestación y el cambio de uso del suelo en programas forestales y de cambio climático.\nImagen 1: mapa de cobertura terrestre de Estados Unidos, National Land Cover Database (NLCD) 2024. Fuente: USGS EROS (dominio público).\nImagen 2 (Colombia): embalse de Guatapé, Antioquia, con su característico mosaico de agua, bosque, pastos y viviendas de recreo. Fuente: Vincent Lefèvre, Wikimedia Commons (CC BY 2.0).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/01-presentacion-asignatura.html#referencias",
+    "href": "chapters/01-presentacion-asignatura.html#referencias",
+    "title": "1  Presentación de la Asignatura",
+    "section": "1.8 Referencias",
+    "text": "1.8 Referencias\n\n\nAnderson, James R., Ernest E. Hardy, John T. Roach, and Richard E.\nWitmer. 1976. A Land Use and Land Cover Classification System for\nUse with Remote Sensor Data. Professional Paper 964. U.S.\nGeological Survey.\n\n\nArrechea-Castillo, Darwin Alexis, Yady Tatiana Solano-Correa, Julián\nFernando Muñoz-Ordóñez, Edgar Leonairo Pencue-Fierro, and Apolinar\nFigueroa-Casas. 2023. “Multiclass Land Use and Land Cover\nClassification of Andean Sub-Basins in Colombia with Sentinel-2 and Deep\nLearning.” Remote Sensing 15 (10): 2521. https://doi.org/10.3390/rs15102521.\n\n\nChuvieco Salinero, Emilio. 2008. Teledetección Ambiental: La\nObservación de La Tierra Desde El Espacio. 3rd ed. Ariel.\n\n\nDi Gregorio, Antonio, and Louisa J. M. Jansen. 2000. Land Cover\nClassification System (LCCS): Classification Concepts and User\nManual. Food; Agriculture Organization of the United Nations (FAO).\n\n\nFagua, J. Camilo, Susana Rodríguez-Buriticá, and Patrick Jantz. 2023.\n“Advancing High-Resolution Land Cover Mapping in Colombia: The\nImportance of a Locally Appropriate Legend.” Remote\nSensing 15 (10): 2522. https://doi.org/10.3390/rs15102522.\n\n\nLillesand, Thomas M., Ralph W. Kiefer, and Jonathan W. Chipman. 2015.\nRemote Sensing and Image Interpretation. 7th ed. John Wiley\n& Sons.\n\n\nRichards, John A., and Xiuping Jia. 2006. Remote Sensing Digital\nImage Analysis: An Introduction. 4th ed. Springer.\n\n\nWolf, Paul R., Bon A. DeWitt, and Benjamin E. Wilkinson. 2014.\nElements of Photogrammetry with Applications in GIS. 4th ed.\nMcGraw-Hill Education.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Presentación de la Asignatura</span>"
+    ]
+  }
+]
