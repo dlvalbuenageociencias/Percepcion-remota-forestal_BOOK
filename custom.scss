@@ -525,20 +525,30 @@ pre.sourceCode, div.sourceCode {
   transition: transform 0.3s ease;
 }
 
-a.unit-card:hover,
-a.unit-card:focus-visible {
+.unit-card-linked:hover,
+.unit-card-linked:focus-within {
   transform: translateY(-4px);
   box-shadow: 0 14px 30px rgba(3, 16, 31, 0.14);
   border-color: $sky-500;
 }
 
-a.unit-card:hover::before,
-a.unit-card:focus-visible::before {
+.unit-card-linked:hover::before,
+.unit-card-linked:focus-within::before {
   transform: scaleX(1);
 }
 
-.unit-card:not(a) {
-  cursor: default;
+// Enlace invisible que estira el área clicable a toda la tarjeta
+// (evita anidar <div>/<h3>/<p> dentro de un <a>, que Pandoc no
+// serializa de forma confiable y produce tarjetas duplicadas/rotas)
+.unit-card-link {
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.unit-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
 }
 
 .unit-card-icon {
@@ -554,8 +564,8 @@ a.unit-card:focus-visible::before {
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
 
-a.unit-card:hover .unit-card-icon,
-a.unit-card:focus-visible .unit-card-icon {
+.unit-card-linked:hover .unit-card-icon,
+.unit-card-linked:focus-within .unit-card-icon {
   background-color: $navy-900;
   color: #ffffff;
   transform: scale(1.08) rotate(-4deg);

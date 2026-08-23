@@ -9,3 +9,5 @@ Thumbs.db
 # Ayudas locales para construir el libro — no se publican en GitHub
 /EJEMPLOS/
 /PRESENTACIONES/
+
+**/*.quarto_ipynb

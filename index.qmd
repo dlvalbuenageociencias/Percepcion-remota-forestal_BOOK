@@ -24,13 +24,13 @@ Cada tarjeta corresponde a una unidad didáctica. Las unidades disponibles enlaz
 
 ::: {.unit-grid}
 
-<a class="unit-card" href="chapters/01-presentacion-asignatura.html">
+<div class="unit-card unit-card-linked">
   <div class="unit-card-icon"><i class="bi bi-flag-fill"></i></div>
   <span class="unit-card-num">Unidad 0</span>
-  <h3 class="unit-card-title">Presentación de la asignatura<span class="unit-card-underline"></span></h3>
+  <h3 class="unit-card-title"><a class="unit-card-link" href="chapters/01-presentacion-asignatura.html">Presentación de la asignatura</a><span class="unit-card-underline"></span></h3>
   <p class="unit-card-desc">Metodología, calendario, evaluación y reglamento del curso.</p>
   <span class="unit-card-status status-available">Disponible</span>
-</a>
+</div>
 
 <div class="unit-card">
   <div class="unit-card-icon"><i class="bi bi-broadcast"></i></div>
