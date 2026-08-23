@@ -4,7 +4,7 @@
 .DS_Store
 Thumbs.db
 
-**/*.quarto_ipynb
+**/*.quarto_ipynb*
 
 # Ayudas locales para construir el libro — no se publican en GitHub
 /EJEMPLOS/

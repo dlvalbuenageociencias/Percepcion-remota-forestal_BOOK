@@ -82,6 +82,74 @@ Cada tarjeta corresponde a una unidad didáctica. Las unidades disponibles enlaz
 
 :::
 
+## Fallas de la asignatura
+
+Este panel muestra el registro de asistencia del curso, identificando a cada estudiante **únicamente por su código estudiantil** (sin nombres ni correos). Pasa el cursor sobre cada barra para ver las fechas puntuales de inasistencia.
+
+```{python}
+#| echo: false
+#| warning: false
+#| message: false
+
+import pandas as pd
+import plotly.graph_objects as go
+
+COLOR_PRIMARY   = "#0b2a4a"  # navy-900
+COLOR_SECONDARY = "#1f7fbc"  # azure-600
+COLOR_GRID      = "#d9e3ec"  # border-soft
+COLOR_BG        = "#f9fbfd"  # bg-page
+COLOR_TEXT      = "#1b2430"  # text-body
+FONT_FAMILY     = "Segoe UI, -apple-system, system-ui, sans-serif"
+
+MESES = ["enero","febrero","marzo","abril","mayo","junio","julio",
+         "agosto","septiembre","octubre","noviembre","diciembre"]
+
+def fecha_es(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} de {MESES[int(m) - 1]} de {y}"
+
+asis = pd.read_csv("data/02-fallas-asignatura/asistencia.csv", dtype={"codigo": str})
+fechas = [c for c in asis.columns if c != "codigo"]
+
+fallas = (asis[fechas] == 0).sum(axis=1)
+fechas_falla = asis[fechas].apply(
+    lambda row: [fecha_es(f) for f, v in zip(fechas, row) if v == 0], axis=1
+)
+
+resumen = pd.DataFrame({
+    "codigo": asis["codigo"],
+    "fallas": fallas,
+    "detalle": fechas_falla.apply(
+        lambda ds: "<br>".join(ds) if ds else "Sin fallas registradas"
+    ),
+})
+resumen = resumen.sort_values(["fallas", "codigo"], ascending=[False, True]).reset_index(drop=True)
+
+fecha_corte = fecha_es(fechas[-1])
+
+fig = go.Figure()
+fig.add_trace(go.Bar(
+    x=resumen["fallas"], y=resumen["codigo"], orientation="h",
+    marker=dict(color=COLOR_SECONDARY, line=dict(width=1, color=COLOR_PRIMARY)),
+    customdata=resumen[["detalle"]].to_numpy(),
+    hovertemplate="<b>Código %{y}</b><br>Fallas: %{x}<br>%{customdata[0]}<extra></extra>",
+))
+fig.update_layout(
+    title=dict(text="Fallas por estudiante (por código)", font=dict(color=COLOR_PRIMARY, size=18, family=FONT_FAMILY)),
+    xaxis=dict(title="Número de fallas", gridcolor=COLOR_GRID, zerolinecolor=COLOR_GRID, dtick=1),
+    yaxis=dict(title="Código estudiantil", type="category", autorange="reversed", gridcolor=COLOR_GRID),
+    plot_bgcolor=COLOR_BG, paper_bgcolor=COLOR_BG,
+    font=dict(family=FONT_FAMILY, color=COLOR_TEXT, size=12),
+    hoverlabel=dict(bgcolor="white", font=dict(family=FONT_FAMILY, color=COLOR_TEXT), bordercolor=COLOR_GRID),
+    margin=dict(t=60, l=90, r=30, b=55),
+    height=max(400, 28 * len(resumen)),
+    showlegend=False,
+)
+fig.show()
+```
+
+*Datos con corte al `{python} fecha_corte`. Fuente: registro de asistencia del curso.*
+
 ---
 
 **Profesor:** Ing. F. David Valbuena
